@@ -1,0 +1,26 @@
+PAYMENT POLICY
+
+1. Accepted Payment Methods
+Customers can pay using supported online
+payment methods displayed during checkout.
+
+2. Payment Confirmation
+An order is confirmed after successful payment
+verification.
+
+3. Failed Payments
+If payment fails, customers should check their
+bank or payment application before retrying.
+
+4. Duplicate Payments
+If a customer is charged more than once for
+the same order, they should contact customer
+support with the transaction details.
+
+5. Refund Method
+Approved refunds are generally sent to the
+original payment method.
+
+6. Payment Security
+Customers should never share their OTP,
+password, or payment credentials with anyone.

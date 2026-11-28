@@ -1,0 +1,16 @@
+
+
+export const ROLES = {
+  ADMIN: "ADMIN",
+  USER: "USER",
+};
+
+export const ORDER_STATUS = {
+  PENDING: "PENDING",
+  CONFIRMED: "CONFIRMED",
+  SHIPPED: "SHIPPED",
+  DELIVERED: "DELIVERED",
+  CANCELLED: "CANCELLED",
+};
+
+export const PAGE_SIZE = 10;
